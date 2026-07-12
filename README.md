@@ -6,9 +6,10 @@ An Incremental Pipeline Project using Google BigQuery to read data regarding Mov
 2. Tools Used
 3. Data Used for Processing
 4. Process Followed in the Project
-5. Usage of Uploaded Files
-6. License
-7. Contact Information
+5. Future Scope of Development
+6. Usage of Uploaded Files
+7. License
+8. Contact Information
 
 ## Aim of the Project
 To develop an incremental pipeline for Google BigQuery using Python to read and analyze data from files that are uploaded in Google Cloud Storage.
@@ -69,6 +70,13 @@ b. Insert the data from the updated/uploaded JSON files to the 'movies_details' 
 c. Update the 'json_upd_det' table with the BigQuery data upload timestamp for every particular JSON file.
 5. Refreshing the Materialized View:  
 a. Refresh the Materialized View 'mv_movies' to get the updated data.
+
+## Future Scope of Development
+1. Use file format which is more read efficient like parquet and avro file formats.
+2. Views can be created as per the analysis requirement.
+3. Data Visualization tools such as Google Data Studio.
+4. If the data source is completely sure of the data being not repetitive and provides clean data, then the usage of materialized view can be removed and the data can be directly queried from the 'movies_details' table itself.
+5. Schedule the 3rd script (3_bigquery_setup_n_upload.py) to run as soon as a file gets uploaded in GCS bucket. This can be done using scheduler tools like Google Cloud Run.
 
 ## Usage of Uploaded Files
 ### Prerequisites
