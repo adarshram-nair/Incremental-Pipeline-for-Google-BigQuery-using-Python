@@ -34,6 +34,7 @@ Uploaded under license: [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0
 
 The dataset has more than 1 million rows representing details of Movies.  
 This dataset is further processed in the subsequent steps of the project. The processing of files is required for accurate data loading and to mimic real life scenarios of data loading.  
+
 Overview of how the data has been modified in the project:
 1. While setting up files for GCS:  
 a. Dropped the 'overview' column  
