@@ -39,7 +39,7 @@ Overview of how the data has been modified in the project:
 a. Dropped the 'overview' column  
 b. Converted the columns 'genres', 'production_companies', 'production_countries' and 'spoken_languages' into arrays.  
 c. Split the data into chunks of 1000 rows and saved it into json files with new names for each file.
-2. While uploading to Tables and Materialized View (MV) in BigQuery:
+2. While uploading to Tables and Materialized View (MV) in BigQuery:  
 a. Uploading to Table: Added a column data_ingested_at into the BigQuery table.  
 b. Uploading to MV: Dropped rows with null values in columns 'movie_id' and 'title'.  
 c. Uploading to MV: Dropped repeating 'movie_id' rows as per filtering logic mentioned in '3_bigquery_setup_n_upload.py' file.
