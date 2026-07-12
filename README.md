@@ -35,10 +35,10 @@ Uploaded under license: [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0
 The dataset has more than 1 million rows representing details of Movies.  
 This dataset is further processed in the subsequent steps of the project. The processing of files is required for accurate data loading and to mimic real life scenarios of data loading.  
 Overview of how the data has been modified in the project:
-1. While setting up files for GCS:
+1. While setting up files for GCS:  
 a. Dropped the 'overview' column  
-b. Converted the columns 'genres', 'production_companies', 'production_countries' and 'spoken_languages' into arrays.
-c. Split the data into chunks of 1000 rows and saved it into json files with new names for each file.  
+b. Converted the columns 'genres', 'production_companies', 'production_countries' and 'spoken_languages' into arrays.  
+c. Split the data into chunks of 1000 rows and saved it into json files with new names for each file.
 2. While uploading to Tables and Materialized View (MV) in BigQuery:
 a. Uploading to Table: Added a column data_ingested_at into the BigQuery table.  
 b. Uploading to MV: Dropped rows with null values in columns 'movie_id' and 'title'.  
